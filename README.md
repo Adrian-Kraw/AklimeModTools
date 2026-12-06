@@ -3,7 +3,7 @@
 # Aklime Mod Tools
 :gb: [English](#english) · :de: [Deutsch](#deutsch)
 
-Personal WoW addon for Midnight (12.0.7).
+Personal WoW addon for Midnight (12.0.7 and higher).
 
 
 
@@ -19,6 +19,7 @@ Overview page with all available slash commands and contact information.
 ### Interface
 Visual adjustments to the game client.
 
+- **Interface Backup**: Saves key bindings, account and character macros, action bars, pet bar, click bindings and the Cooldown Manager layout as profiles per class and specialization and loads them again after a reset. Your own Edit Mode layouts and the account settings from Gameplay and Accessibility have their own sections. Everything is saved by hand and nothing is overwritten without asking. You find it at the very top of Interface
 - **Elite Frame**: Adds the dragon on the player portrait with one of four styles (silver/gold, with or without wings)
 - **Rare Enemies**: Adds a silver dragon to the star indicator of rare enemies
 - **Dungeon Eye**: Moves the LFG eye to the minimap border, freely positionable via drag
@@ -149,6 +150,7 @@ Drag the button to move it along the minimap border.
 | `/akm todo` | Open / close to-do list |
 | `/akm ignore` | Open / close extended ignore list |
 | `/akm played` | Show playtime of all characters |
+| `/akm backup` | Show interface backup status and last report |
 | `/rl` `/nl` | Reload interface |
 | `/akmana` | Show mana warning status |
 | `/akmana test` | Send mana warning test message |
@@ -160,7 +162,7 @@ Drag the button to move it along the minimap border.
 
 # Aklime Mod Tools
 
-Persönliches WoW Addon für Midnight (12.0.7).
+Persönliches WoW Addon für Midnight (12.0.7 und höher).
 
 
 
@@ -176,6 +178,7 @@ Persönliches WoW Addon für Midnight (12.0.7).
 ### Interface
 Visuelle Anpassungen am Spielclient.
 
+- **Interface Absicherung**: Sichert Tastenbelegung, Account- und Charaktermakros, Aktionsleisten, Haustierleiste, Klick-Belegungen und das Layout des Cooldown-Managers als Profile pro Klasse und Spezialisierung und lädt sie nach einem Reset wieder. Eigene Edit-Mode-Layouts und die Account-Einstellungen aus Gameplay und Zugänglichkeit haben eigene Abschnitte. Gesichert wird von Hand und nichts wird ohne Rückfrage überschrieben. Du findest es ganz oben unter Interface
 - **Elite Frame**: Fügt den Drachen am Spielerportrait mit einem von vier Stilen (silber/gold, mit oder ohne Flügel)
 - **Seltene Gegner**: Ergänzt den Stern bei seltenen Gegnern durch einen silbernen Drachen
 - **Dungeon Eye**: Verschiebt das LFG-Auge an den Minimap-Rand, frei per Drag positionierbar
@@ -306,6 +309,7 @@ Per Drag lässt sich der Button am Minimap-Rand verschieben.
 | `/akm todo` | ToDo-Liste öffnen / schließen |
 | `/akm ignore` | Erweiterte Ignore-Liste öffnen / schließen |
 | `/akm played` | Gespielte Zeit aller Chars anzeigen |
+| `/akm backup` | Status der Interface Absicherung und letzter Bericht |
 | `/rl` `/nl` | Interface neu laden |
 | `/akmana` | Mana-Warnung Status anzeigen |
 | `/akmana test` | Mana-Warnung Testnachricht senden |
