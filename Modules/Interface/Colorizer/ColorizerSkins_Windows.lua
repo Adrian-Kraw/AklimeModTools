@@ -477,7 +477,8 @@ C:Register("winCollections", {
             }) do SkinNS(f,ir,ig,ib,ia) end
             T(WardrobeCollectionFrame.progressBar.border,ir,ig,ib,ia)
             T(HeirloomsJournal.progressBar.border,ir,ig,ib,ia)
-            T(ToyBox.progressBar.border,ir,ig,ib,ia)
+            local toyBar=ToyBox.ProgressTracker or ToyBox.progressBar
+            T(toyBar and toyBar.border,ir,ig,ib,ia)
             T(MountJournalSummonRandomFavoriteButtonBorder,ir,ig,ib,ia)
             T(PetJournalSummonRandomFavoritePetButtonBorder,ir,ig,ib,ia)
             T(PetJournalHealPetButtonBorder,ir,ig,ib,ia)
