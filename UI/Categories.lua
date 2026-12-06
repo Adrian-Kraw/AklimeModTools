@@ -800,6 +800,8 @@ local function interfaceFactory(factory, node)
         factory(d.Template, toggleInitializer)
     elseif d.Template == "AklimeMod_SubColorTemplate" and (d.mouseRingColor or d.mouseTrailColor) then
         factory(d.Template, mouseColorInitializer)
+    elseif d.Template == "AklimeMod_InfoCardTemplate" then
+        factory(d.Template, AklimeMod_InfoCard.Init)
     else
         -- All colorizer templates
         AklimeMod_ColorizerRightFactory(factory, node)
@@ -1001,6 +1003,12 @@ local function BuildInterfaceContent(filter)
     RSV():SetElementFactory(interfaceFactory, function() end)
 
     local dp3 = CreateTreeDataProvider()
+
+    AklimeMod_BackupPanel.AddNodes(dp3, {
+        addPlainModule = addPlainModule,
+        addInfo        = addInfo,
+        addDropdown    = addDropdown,
+    })
 
     dp3:Insert({ Template = "AklimeMod_SeparatorTemplate", label = L["sec_char_portrait"], centered = true })
 
